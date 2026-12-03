@@ -467,12 +467,6 @@ if (majorBuildingPermit) {
       desc:'ترخيص بالبناء يصدر من البلدية طبقًا للمستندات والخرائط المعتمدة من قبلها.',
       procedures:[...standardMajorPermitProcedures],docs:[...standardMajorPermitDocs],
       duration:'من 3 إلى 10 أيام عمل رسمي',fees:standardMajorPermitFee
-    },
-    {
-      label:'فصل / دمج وحدات بعد إصدار شهادة إكمال الأعمال',
-      name:'طلب إباحة بناء كبرى — فصل / دمج وحدات بعد إصدار شهادة إكمال الأعمال',code:'BP-TS-01-R',
-      desc:'فصل أو دمج وحدات بعد إصدار شهادة إكمال الأعمال.',
-      procedures:[],docs:[],duration:'من يوم إلى 5 أيام عمل رسمي',fees:'غير محددة في المصدر المرفق.'
     }
   ];
 }
