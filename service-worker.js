@@ -1,11 +1,11 @@
-const CACHE_NAME='municipal-guide-v2';
+const CACHE_NAME='municipal-guide-v3';
 const LOCAL_FILES=[
   './',
   './index.html',
-  './styles.css',
-  './i18n.js',
-  './data.js',
-  './app.js',
+  './styles.css?v=20261203.2',
+  './i18n.js?v=20261203.2',
+  './data.js?v=20261203.2',
+  './app.js?v=20261203.2',
   './manifest.webmanifest',
   './offline.html',
   './icons/icon-192.png',
